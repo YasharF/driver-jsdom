@@ -40,7 +40,7 @@
     "ignore": "node_modules/**"
   },
   "dependencies": {
-    "jsdom": "^31.3.0"
+    "jsdom": "^28.0.0"
   },
   "peerDependencies": {
     "@mochify/mochify": ">=2.0.0"
