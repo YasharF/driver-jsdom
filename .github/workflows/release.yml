@@ -18,7 +18,7 @@ jobs:
   release:
     needs: [build]
     if: >
-      github.repository_owner == 'mochify-js' &&
+      github.repository_owner == 'YasharF' &&
       github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
