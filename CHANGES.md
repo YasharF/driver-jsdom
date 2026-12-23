@@ -1,5 +1,7 @@
 # Changes
 
+Release notes for newer versions are in [GitHub Releases](https://github.com/mochify-js/driver-jsdom/releases).
+
 ## 2.0.0
 
 - [`6fa2093`](https://github.com/mochify-js/driver-jsdom/commit/6fa20930af8b5def509f9300fdf923b2b2beb64a)
